@@ -20,7 +20,7 @@ class I18nTest extends AimeosTestAbstract
 				->will( $this->returnValue( array() ) );
 		}
 
-		$object = new \Aimeos\Shop\Base\I18n($aimeos, $configMock);
+		$object = new \Aimeos\Shop\Base\I18n($configMock, $aimeos);
 		$list = $object->get( array('en') );
 
 		$this->assertInstanceOf( '\Aimeos\MW\Translation\Iface', $list['en'] );
